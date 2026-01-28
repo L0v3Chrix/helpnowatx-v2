@@ -1,0 +1,309 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ============================================================================
+   HELP NOW ATX × HEART FORWARD FOUNDATION — Design Tokens
+   ============================================================================ */
+
+:root {
+  /* Background - Cool purple-charcoal (matches HFF) */
+  --hf-bg-base: #15131a;
+  --hf-bg-elevated: #1f1d26;
+  --hf-bg-surface: #2a2731;
+
+  /* Foreground / Text */
+  --hf-text-primary: #f8f6f2;
+  --hf-text-secondary: #c5c0b8;
+  --hf-text-muted: #7a7572;
+
+  /* Brand: Plum (primary purple) */
+  --hf-plum: #5C3158;
+  --hf-plum-dark: #4A2848;
+  --hf-plum-light: #6B3A68;
+
+  /* Brand: Ruby (primary red) */
+  --hf-ruby: #8B2D3A;
+  --hf-ruby-dark: #722535;
+  --hf-ruby-light: #A33545;
+
+  /* Accent - Vibrant magenta-red for CTAs */
+  --hf-accent: #C42D44;
+  --hf-accent-hover: #D43D54;
+
+  /* Category Colors */
+  --cat-crisis: #DC2626;
+  --cat-food: #059669;
+  --cat-housing: #4F46E5;
+  --cat-healthcare: #0EA5E9;
+  --cat-recovery: #A855F7;
+  --cat-legal: #6B7280;
+  --cat-employment: #D946EF;
+  --cat-transport: #10B981;
+
+  /* Surface */
+  --hf-glass: rgba(255, 255, 255, 0.05);
+  --hf-glass-border: rgba(255, 255, 255, 0.1);
+
+  /* Buttons */
+  --hf-btn-cream-bg: #f8f6f2;
+  --hf-btn-cream-text: #1a1520;
+  --hf-btn-cream-hover: #ebe8e2;
+
+  /* Cream color for cards */
+  --hf-cream: #f8f6f2;
+
+  /* Typography - uses next/font CSS variables */
+  --font-heading: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-inter), system-ui, sans-serif;
+
+  /* Spacing */
+  --radius-card: 1.5rem;
+  --radius-button: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 2px var(--hf-bg-base), 0 0 0 4px var(--hf-accent);
+}
+
+/* ============================================================================
+   BASE STYLES
+   ============================================================================ */
+
+@layer base {
+  * {
+    @apply border-[var(--hf-glass-border)];
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--hf-bg-base);
+    color: var(--hf-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  :focus-visible {
+    outline: none;
+    box-shadow: var(--focus-ring);
+  }
+
+  ::selection {
+    background-color: var(--hf-ruby);
+    color: var(--hf-text-primary);
+  }
+}
+
+/* ============================================================================
+   TYPOGRAPHY
+   ============================================================================ */
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--hf-text-primary);
+    line-height: 1.1;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 400;
+  }
+
+  h2 {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    font-weight: 600;
+  }
+
+  p {
+    color: var(--hf-text-secondary);
+    line-height: 1.6;
+  }
+
+  a {
+    color: var(--hf-text-primary);
+    text-decoration: none;
+    transition: color var(--duration-fast) var(--ease-default);
+  }
+
+  a:hover {
+    color: var(--hf-ruby-light);
+  }
+}
+
+/* ============================================================================
+   COMPONENT UTILITIES
+   ============================================================================ */
+
+@layer utilities {
+  /* Glass effect */
+  .glass {
+    background: var(--hf-glass);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--hf-glass-border);
+  }
+
+  /* Crisis banner */
+  .crisis-banner {
+    background: linear-gradient(90deg, var(--cat-crisis) 0%, #B91C1C 100%);
+  }
+
+  /* Category cards */
+  .cat-crisis { background-color: var(--cat-crisis); }
+  .cat-food { background-color: var(--cat-food); }
+  .cat-housing { background-color: var(--cat-housing); }
+  .cat-healthcare { background-color: var(--cat-healthcare); }
+  .cat-recovery { background-color: var(--cat-recovery); }
+  .cat-legal { background-color: var(--cat-legal); }
+  .cat-employment { background-color: var(--cat-employment); }
+  .cat-transport { background-color: var(--cat-transport); }
+
+  /* Text colors */
+  .text-cream { color: var(--hf-text-primary); }
+  .text-muted { color: var(--hf-text-secondary); }
+  .text-subtle { color: var(--hf-text-muted); }
+
+  /* Background colors */
+  .bg-hf { background-color: var(--hf-bg-base); }
+  .bg-hf-elevated { background-color: var(--hf-bg-elevated); }
+  .bg-hf-surface { background-color: var(--hf-bg-surface); }
+
+  /* Button variants */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 500;
+    transition: all var(--duration-fast) var(--ease-default);
+  }
+
+  .btn-cream {
+    background-color: var(--hf-btn-cream-bg);
+    color: var(--hf-btn-cream-text);
+  }
+
+  .btn-cream:hover {
+    background-color: var(--hf-btn-cream-hover);
+  }
+
+  .btn-accent {
+    background-color: var(--hf-accent);
+    color: white;
+  }
+
+  .btn-accent:hover {
+    background-color: var(--hf-accent-hover);
+  }
+
+  .btn-ghost {
+    background-color: transparent;
+    color: var(--hf-text-primary);
+    border: 1px solid var(--hf-glass-border);
+  }
+
+  .btn-ghost:hover {
+    background-color: var(--hf-glass);
+  }
+
+  /* Font families */
+  .font-heading { font-family: var(--font-heading); }
+  .font-body { font-family: var(--font-body); }
+}
+
+/* ============================================================================
+   ANIMATIONS
+   ============================================================================ */
+
+@layer utilities {
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes slide-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse-urgent {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+
+  .animate-fade-in {
+    animation: fade-in var(--duration-normal) var(--ease-default);
+  }
+
+  .animate-slide-up {
+    animation: slide-up var(--duration-normal) var(--ease-default);
+  }
+
+  .animate-pulse-urgent {
+    animation: pulse-urgent 2s ease-in-out infinite;
+  }
+}
+
+/* ============================================================================
+   TAILWIND THEME EXTENSIONS
+   ============================================================================ */
+
+@theme inline {
+  --color-background: var(--hf-bg-base);
+  --color-foreground: var(--hf-text-primary);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-heading);
+
+  /* Brand colors */
+  --color-hf-bg: var(--hf-bg-base);
+  --color-hf-elevated: var(--hf-bg-elevated);
+  --color-hf-surface: var(--hf-bg-surface);
+  --color-hf-plum: var(--hf-plum);
+  --color-hf-ruby: var(--hf-ruby);
+  --color-hf-accent: var(--hf-accent);
+  --color-hf-cream: var(--hf-cream);
+
+  /* Category colors */
+  --color-crisis: var(--cat-crisis);
+  --color-food: var(--cat-food);
+  --color-housing: var(--cat-housing);
+  --color-healthcare: var(--cat-healthcare);
+  --color-recovery: var(--cat-recovery);
+  --color-legal: var(--cat-legal);
+  --color-employment: var(--cat-employment);
+  --color-transport: var(--cat-transport);
+}

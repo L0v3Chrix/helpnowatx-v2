@@ -95,7 +95,7 @@ export function SiteFooter() {
           <div>
             <h4 className="font-semibold text-cream mb-4">Powered By</h4>
             <Link
-              href="https://heartforwardfoundation.org"
+              href="https://heartforwardfoundation.com"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-3 p-4 rounded-xl bg-[var(--hf-glass)] border border-[var(--hf-glass-border)] hover:bg-[var(--hf-plum)]/20 transition-colors group"
@@ -119,7 +119,7 @@ export function SiteFooter() {
                 Need recovery living support?
               </p>
               <Link
-                href="https://heartforwardfoundation.org/scholarships/eligibility?utm_source=helpnowatx&utm_medium=footer"
+                href="https://heartforwardfoundation.com/scholarships/eligibility?utm_source=helpnowatx&utm_medium=footer"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[var(--hf-accent)] hover:text-[var(--hf-accent-hover)] text-sm font-medium transition-colors"

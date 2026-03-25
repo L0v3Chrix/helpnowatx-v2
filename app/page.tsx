@@ -251,7 +251,7 @@ export default function HomePage() {
 
             <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Link
-                href="https://heartforwardfoundation.org/scholarships/eligibility?utm_source=helpnowatx&utm_medium=crosslink"
+                href="https://heartforwardfoundation.com/scholarships/eligibility?utm_source=helpnowatx&utm_medium=crosslink"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-accent gap-2"
@@ -260,7 +260,7 @@ export default function HomePage() {
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                href="https://heartforwardfoundation.org?utm_source=helpnowatx&utm_medium=crosslink"
+                href="https://heartforwardfoundation.com?utm_source=helpnowatx&utm_medium=crosslink"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-ghost gap-2"

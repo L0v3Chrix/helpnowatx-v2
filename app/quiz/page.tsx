@@ -158,7 +158,7 @@ export default function QuizPage() {
                   Heart Forward Foundation offers scholarships for verified recovery homes.
                 </p>
                 <Link
-                  href="https://heartforwardfoundation.org/scholarships/eligibility?utm_source=helpnowatx&utm_medium=quiz"
+                  href="https://heartforwardfoundation.com/scholarships/eligibility?utm_source=helpnowatx&utm_medium=quiz"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-accent text-sm"

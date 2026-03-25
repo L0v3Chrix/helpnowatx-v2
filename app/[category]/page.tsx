@@ -129,7 +129,7 @@ export default async function CategoryPage({ params }: Props) {
               homes.
             </p>
             <Link
-              href="https://heartforwardfoundation.org/scholarships/eligibility?utm_source=helpnowatx&utm_medium=recovery_page"
+              href="https://heartforwardfoundation.com/scholarships/eligibility?utm_source=helpnowatx&utm_medium=recovery_page"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-accent"

@@ -81,7 +81,7 @@ export function SiteHeader() {
 
             {/* HFF Badge */}
             <Link
-              href="https://heartforwardfoundation.org"
+              href="https://heartforwardfoundation.com"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1 text-[var(--hf-text-muted)] hover:text-[var(--hf-plum-light)] text-sm transition-colors"
@@ -144,7 +144,7 @@ export function SiteHeader() {
             </Link>
 
             <Link
-              href="https://heartforwardfoundation.org"
+              href="https://heartforwardfoundation.com"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 py-3 text-[var(--hf-plum-light)] border-t border-[var(--hf-glass-border)] mt-2"

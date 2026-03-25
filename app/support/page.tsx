@@ -35,7 +35,7 @@ export default function SupportPage() {
               and expand our reach.
             </p>
             <Link
-              href="https://heartforwardfoundation.org/get-involved/donate?utm_source=helpnowatx&utm_medium=support_page"
+              href="https://heartforwardfoundation.com/get-involved/donate?utm_source=helpnowatx&utm_medium=support_page"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-accent w-full"
@@ -76,7 +76,7 @@ export default function SupportPage() {
               skills to make Help Now ATX better.
             </p>
             <Link
-              href="https://heartforwardfoundation.org/get-involved/volunteer?utm_source=helpnowatx&utm_medium=support_page"
+              href="https://heartforwardfoundation.com/get-involved/volunteer?utm_source=helpnowatx&utm_medium=support_page"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-ghost w-full gap-2"

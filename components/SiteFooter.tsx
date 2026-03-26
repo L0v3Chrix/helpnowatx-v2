@@ -37,7 +37,7 @@ export function SiteFooter() {
               <span>Serving Travis County, TX</span>
             </div>
             <p className="text-[var(--hf-text-muted)] text-sm mt-2">
-              516+ verified resources, updated daily.
+              515 resources — verification in progress.
             </p>
           </div>
 
@@ -130,8 +130,15 @@ export function SiteFooter() {
           </div>
         </div>
 
+        {/* Verification Transparency Notice */}
+        <div className="mt-10 p-4 rounded-xl bg-amber-950/30 border border-amber-800/40">
+          <p className="text-amber-400/90 text-xs leading-relaxed">
+            <span className="font-semibold">⚠️ Data Transparency:</span> This directory contains 515 resources sourced from the community and public records. As of March 2026, <strong>6 have been fully verified</strong>, 56 partially confirmed, and 415 are community-sourced and not yet independently verified. We are actively working through verification. Resources marked "Unverified" may contain outdated information — always call ahead. <Link href="/about" className="underline hover:text-amber-300">Learn about our verification process →</Link>
+          </p>
+        </div>
+
         {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-[var(--hf-glass-border)]">
+        <div className="mt-8 pt-8 border-t border-[var(--hf-glass-border)]">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[var(--hf-text-muted)] text-sm">
             <p>© {new Date().getFullYear()} Help Now ATX × Heart Forward Foundation</p>
             <div className="flex items-center gap-4">

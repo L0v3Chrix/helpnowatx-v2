@@ -1,7 +1,55 @@
 "use client";
 
-import { Resource } from "@/types/resource";
-import { Phone, MapPin, Globe, Clock, ChevronRight } from "lucide-react";
+import { Resource, VerificationStatus } from "@/types/resource";
+import { Phone, MapPin, Globe, Clock, ShieldCheck, ShieldAlert, ShieldX, Shield } from "lucide-react";
+
+function VerificationBadge({ status }: { status?: VerificationStatus }) {
+  if (!status || status === "unverified") {
+    return (
+      <span
+        title="Community sourced — not yet independently verified"
+        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs bg-zinc-700/60 text-zinc-400 border border-zinc-600"
+      >
+        <Shield className="w-3 h-3" />
+        Unverified
+      </span>
+    );
+  }
+  if (status === "verified") {
+    return (
+      <span
+        title="Independently verified across multiple sources"
+        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs bg-emerald-900/50 text-emerald-400 border border-emerald-700"
+      >
+        <ShieldCheck className="w-3 h-3" />
+        Verified
+      </span>
+    );
+  }
+  if (status === "updated") {
+    return (
+      <span
+        title="Partially confirmed — IRS data match, lower confidence"
+        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs bg-amber-900/40 text-amber-400 border border-amber-700"
+      >
+        <ShieldAlert className="w-3 h-3" />
+        Partially Verified
+      </span>
+    );
+  }
+  if (status === "unreachable") {
+    return (
+      <span
+        title="Organization could not be reached — information may be outdated"
+        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs bg-red-900/40 text-red-400 border border-red-700"
+      >
+        <ShieldX className="w-3 h-3" />
+        Unreachable
+      </span>
+    );
+  }
+  return null;
+}
 
 interface ResourceCardProps {
   resource: Resource;
@@ -12,9 +60,12 @@ export function ResourceCard({ resource }: ResourceCardProps) {
     <div className="glass rounded-2xl p-5 hover:bg-[var(--hf-glass)] transition-colors">
       <div className="flex justify-between items-start gap-4">
         <div className="flex-1 min-w-0">
-          <h3 className="font-semibold text-cream text-lg mb-1 truncate">
-            {resource.name}
-          </h3>
+          <div className="flex items-start justify-between gap-2 mb-1">
+            <h3 className="font-semibold text-cream text-lg truncate">
+              {resource.name}
+            </h3>
+            <VerificationBadge status={resource.verificationStatus} />
+          </div>
           <p className="text-[var(--hf-text-secondary)] text-sm line-clamp-2 mb-3">
             {resource.description}
           </p>
@@ -85,9 +136,14 @@ export function ResourceCard({ resource }: ResourceCardProps) {
         </div>
       )}
 
-      {resource.lastVerified && (
+      {resource.verificationNote && resource.verificationStatus === "unverified" && (
+        <p className="mt-3 text-xs text-zinc-500 italic">
+          ⚠️ {resource.verificationNote}
+        </p>
+      )}
+      {resource.lastVerified && resource.verificationStatus !== "unverified" && (
         <p className="mt-3 text-xs text-[var(--hf-text-muted)]">
-          Verified: {new Date(resource.lastVerified).toLocaleDateString()}
+          Last checked: {new Date(resource.lastVerified).toLocaleDateString()}
         </p>
       )}
     </div>

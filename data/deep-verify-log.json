@@ -1,0 +1,1671 @@
+{
+  "run_date": "2026-03-26",
+  "results": [
+    {
+      "id": "res-1",
+      "name": "ICEE Crisis Hotline",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-2",
+      "name": "Integral Care Crisis Hotline",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-3",
+      "name": "SAFE Alliance",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "medium",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742320657, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-4",
+      "name": "National Suicide and Crisis Lifeline",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-5",
+      "name": "Veterans Crisis Line",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-6",
+      "name": "Crisis Text Line",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-7",
+      "name": "Austin Police Department Non-Emergency",
+      "verified_at": "2026-03-26",
+      "status": "verified",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "google_maps"
+      ],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-8",
+      "name": "Travis County Emergency Services",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "medium",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "official_site",
+        "propublica_irs"
+      ],
+      "evidence": [
+        "Phone updated from official site (single source - LOW confidence)",
+        "Contact email found: Charles.Brotherton@traviscountytx.gov",
+        "IRS record found: EIN 237413711, NTEE E62Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-9",
+      "name": "Texas Crisis Text Line",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "official_site"
+      ],
+      "evidence": [
+        "Contact email found: global@crisistextline.org"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-10",
+      "name": "LGBTQ+ National Hotline",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-11",
+      "name": "Austin Grief and Loss Center",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 260300371, NTEE F60"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-12",
+      "name": "Christi Center",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 300811201, NTEE X99"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-13",
+      "name": "Integral Care",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-14",
+      "name": "Shalom Austin",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741469465, NTEE T70Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-15",
+      "name": "Life Works",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 731667320, NTEE J20"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-16",
+      "name": "Harvest Trauma Center",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-17",
+      "name": "NAMI Central Texas",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742374858, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-18",
+      "name": "Austin State Hospital",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741601222, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-19",
+      "name": "Bluebonnet Trails Community Services",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742795332, NTEE F33"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-20",
+      "name": "Family Life Counseling of Austin",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742657050, NTEE P70Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-21",
+      "name": "Angel House",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 204860946, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-22",
+      "name": "Street Forum Mutual Aid",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-23",
+      "name": "Caritas of Austin",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741909670, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-24",
+      "name": "Trinity Center",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 871194287, NTEE O50"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-25",
+      "name": "Sunrise Navigation Center",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-26",
+      "name": "Central Presbyterian Church",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 751330538, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-27",
+      "name": "University Baptist Church (God's Family Dinner)",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 750991724, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-28",
+      "name": "Mobile Loaves and Fishes",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-29",
+      "name": "First United Methodist Church",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 237234326, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-30",
+      "name": "Austin Presbyterian Seminary",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741143056, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-31",
+      "name": "Salvation Army - East Austin",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 596748098, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-32",
+      "name": "Community First! Village",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-33",
+      "name": "Austin Recovery",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741609108, NTEE E65"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-34",
+      "name": "Sacred Heart Catholic Church",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 756039216, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-35",
+      "name": "St. Matthew's Episcopal Church",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742655750, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-36",
+      "name": "Interfaith Action for Economic Justice",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-37",
+      "name": "Austin Christian Fellowship",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742663285, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-38",
+      "name": "Central Texas Food Bank",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742217350, NTEE K31Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-39",
+      "name": "Manos de Cristo Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742511974, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-40",
+      "name": "Hyde Park Baptist Church Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742431052, NTEE X21I"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-41",
+      "name": "Society of Saint Vincent de Paul Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 814906987, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-42",
+      "name": "St. Ignatius Martyr Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741313906, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-43",
+      "name": "Micah 6",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 461436016, NTEE T22"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-44",
+      "name": "Hope Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 932571537, NTEE K31"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-45",
+      "name": "Harvest Blessings Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-46",
+      "name": "East Austin Neighborhood Center Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-47",
+      "name": "St. Johns Community Center Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 260628703, NTEE X21"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-48",
+      "name": "Travis County Community Center Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-49",
+      "name": "Bethany Lutheran Church Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741246245, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-50",
+      "name": "South Austin Community Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 464876309, NTEE Q20"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-51",
+      "name": "Wildflower Terrace Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-52",
+      "name": "Austin Food Bank Mobile Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 463072976, NTEE D99"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-53",
+      "name": "Good Samaritan Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-54",
+      "name": "Westlake Hills Presbyterian Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 393722474, NTEE B12"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-55",
+      "name": "Austin Area Interreligious Ministries Food Pantry",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-56",
+      "name": "Helping Hand Home Food Distribution",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741144638, NTEE P730"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-57",
+      "name": "University United Methodist Church Pantry",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741143134, NTEE X20"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-58",
+      "name": "Dove Springs Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-59",
+      "name": "2nd Street Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-60",
+      "name": "Dittmar Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-61",
+      "name": "Nixta Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-62",
+      "name": "Brentwood Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-63",
+      "name": "Pearl Street Fridge",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-64",
+      "name": "Salvation Army Downtown Shelter",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-65",
+      "name": "Austin Shelter for Women and Children",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-66",
+      "name": "The Rathgeber Center for Families",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-67",
+      "name": "Casa Marianella",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742377341, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-68",
+      "name": "LifeWorks Emergency Shelter",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-69",
+      "name": "The ARCH (Austin Resource Center for the Homeless)",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-70",
+      "name": "Front Steps (Downtown)",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-71",
+      "name": "Caritas of Austin Emergency Services",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 741909670, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-72",
+      "name": "Foundation for the Homeless",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 756036753, NTEE A51I"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-73",
+      "name": "Community Advocates for Teens and Parents",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 270178272, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-74",
+      "name": "Family Eldercare Emergency Housing",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-75",
+      "name": "Austin Emergency Housing Network",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-76",
+      "name": "Sacred Heart Community Services",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 272901548, NTEE E32"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-77",
+      "name": "Hill Country Community Action",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742452519, NTEE T31Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-78",
+      "name": "ECHO (Ending Community Homelessness Coalition)",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-79",
+      "name": "Austin Disaster Relief Network",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 264789907, NTEE M20"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-80",
+      "name": "Foundation Communities",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742678601, NTEE L200"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-81",
+      "name": "Housing Authority of the City of Austin",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 751155944, NTEE L20"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-82",
+      "name": "Travis County Housing Authority",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 922464530, NTEE L12"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-83",
+      "name": "Green Doors",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 900505937, NTEE C60"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-84",
+      "name": "Saint Louise House",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-85",
+      "name": "Sunrise Navigation Center",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-86",
+      "name": "Trinity Center",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 871194287, NTEE O50"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-87",
+      "name": "The Charlie Center (Mosaic Church North)",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-88",
+      "name": "SAFE Alliance",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742320657, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-89",
+      "name": "Volunteer Healthcare",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 412121149, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-90",
+      "name": "Community Care",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 461185754, NTEE E21"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-91",
+      "name": "Lonestar Circle of Care",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-92",
+      "name": "Peoples Community Clinic",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 237087608, NTEE E32Z"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-93",
+      "name": "Dell Seton Medical Center at UT",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-94",
+      "name": "East 2nd Street Clinic",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-95",
+      "name": "Manos de Cristo Dental Center",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742511974, NTEE null"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-96",
+      "name": "WellMed",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 205087010, NTEE B60"
+      ],
+      "conflicts": []
+    },
+    {
+      "id": "res-97",
+      "name": "Suvida Primary Care Doctors",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-98",
+      "name": "Affordable Dentures",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-99",
+      "name": "Lonestar Circle of Care Pink Bus (Mobile Mammography)",
+      "verified_at": "2026-03-26",
+      "status": "unreachable",
+      "confidence": "none",
+      "sources_checked": [
+        "official_site",
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [],
+      "evidence": [],
+      "conflicts": []
+    },
+    {
+      "id": "res-100",
+      "name": "St. David's Community Health Centers",
+      "verified_at": "2026-03-26",
+      "status": "updated",
+      "confidence": "low",
+      "sources_checked": [
+        "google_maps",
+        "propublica_irs"
+      ],
+      "sources_found": [
+        "propublica_irs"
+      ],
+      "evidence": [
+        "IRS record found: EIN 742898888, NTEE G05"
+      ],
+      "conflicts": []
+    }
+  ],
+  "summary": {
+    "statuses": {
+      "verified": 6,
+      "updated": 56,
+      "unreachable": 38
+    },
+    "confidences": {
+      "low": 60,
+      "medium": 2,
+      "none": 38
+    },
+    "emails_harvested": 2
+  }
+}

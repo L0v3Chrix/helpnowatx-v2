@@ -12,7 +12,9 @@
       "Cold weather emergency activation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-2",
@@ -26,7 +28,9 @@
       "24/7 mental health crisis support, immediate emotional support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-3",
@@ -41,7 +45,10 @@
       "24/7 domestic violence & sexual assault hotline, emergency shelter"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742320657,
+    "verificationStatus": "updated",
+    "verificationConfidence": "medium"
   },
   {
     "id": "res-4",
@@ -55,7 +62,9 @@
       "24/7 suicide prevention and crisis support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-5",
@@ -69,7 +78,9 @@
       "Crisis support for veterans"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-6",
@@ -83,7 +94,9 @@
       "Text-based crisis counseling"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-7",
@@ -97,7 +110,9 @@
       "Non-emergency police assistance, reports, information"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "verified",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-8",
@@ -106,13 +121,18 @@
     "subcategories": [],
     "description": "County-wide emergency response coordination, disaster preparedness, and emergency management services for Travis County residents.",
     "state": "TX",
-    "phone": "512-854-9130",
+    "phone": "(512) 854-4416",
     "website": "www.traviscountytx.gov/emergency-services",
     "services": [
       "Emergency assistance, disaster response"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "contactEmail": "Charles.Brotherton@traviscountytx.gov",
+    "ein": 237413711,
+    "nteeCode": "E62Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "medium"
   },
   {
     "id": "res-9",
@@ -127,7 +147,10 @@
       "Texas-specific crisis text support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "contactEmail": "global@crisistextline.org",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-10",
@@ -142,7 +165,9 @@
       "Crisis support for LGBTQ+ individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-11",
@@ -157,7 +182,11 @@
       "Grief counseling services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 260300371,
+    "nteeCode": "F60",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-12",
@@ -172,7 +201,11 @@
       "Mental health counseling"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 300811201,
+    "nteeCode": "X99",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-13",
@@ -186,7 +219,9 @@
       "Behavioral health, walk-in mental health assessment, case management"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-14",
@@ -200,7 +235,11 @@
       "Counseling services, flexible with co-pays"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741469465,
+    "nteeCode": "T70Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-15",
@@ -214,7 +253,11 @@
       "No age requirements, sliding fee scale for adults, grants for families with children 17 and under"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 731667320,
+    "nteeCode": "J20",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-16",
@@ -228,7 +271,9 @@
       "Counseling, medication management, basic needs case management for survivors of physical violence"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-17",
@@ -244,7 +289,10 @@
       "Mental health care and support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742374858,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-18",
@@ -259,7 +307,10 @@
       "Inpatient psychiatric services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741601222,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-19",
@@ -273,7 +324,11 @@
       "Mental health and intellectual disability services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742795332,
+    "nteeCode": "F33",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-20",
@@ -287,7 +342,11 @@
       "Individual, family, and group counseling"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742657050,
+    "nteeCode": "P70Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-21",
@@ -305,7 +364,10 @@
       "Daily sack breakfast & coffee, sack lunch with soup, showers, men's clothes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 204860946,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-22",
@@ -322,7 +384,9 @@
       "Hot breakfast tacos/sandwiches, coffee, water, hygiene supplies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-23",
@@ -340,7 +404,10 @@
       "Free nutritious lunch (across from the ARCH)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741909670,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-24",
@@ -358,7 +425,11 @@
       "Breakfast served at doors, Sunday lunch with optional worship"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 871194287,
+    "nteeCode": "O50",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-25",
@@ -376,7 +447,9 @@
       "Hot lunch and coffee/tea, coordinated assessments, mail, showers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-26",
@@ -394,7 +467,10 @@
       "Hot breakfast, hygiene, clothing, support group"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 751330538,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-27",
@@ -412,7 +488,10 @@
       "Boxed dinners, wifi & outlets available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 750991724,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-28",
@@ -427,7 +506,9 @@
       "Mobile food trucks - call for daily locations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-29",
@@ -443,7 +524,10 @@
       "Free lunch after worship service"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 237234326,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-30",
@@ -459,7 +543,10 @@
       "Free community lunch"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741143056,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-31",
@@ -475,7 +562,10 @@
       "Hot lunch, case management services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 596748098,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-32",
@@ -490,7 +580,9 @@
       "Community meals, job training, transitional housing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-33",
@@ -506,7 +598,11 @@
       "Breakfast program, recovery support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741609108,
+    "nteeCode": "E65",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-34",
@@ -522,7 +618,10 @@
       "Food distribution, family assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 756039216,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-35",
@@ -538,7 +637,10 @@
       "Mobile food pantry, community breakfast"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742655750,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-36",
@@ -552,7 +654,9 @@
       "Coordinates meals at multiple congregations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-37",
@@ -568,7 +672,10 @@
       "Community lunch, clothing distribution"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742663285,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-38",
@@ -583,7 +690,11 @@
       "Find free food locations near you"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742217350,
+    "nteeCode": "K31Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-39",
@@ -601,7 +712,10 @@
       "No income/zip limits, 12 people served daily"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742511974,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-40",
@@ -619,7 +733,11 @@
       "Shelf stable food, household supplies, vegetables, clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742431052,
+    "nteeCode": "X21I",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-41",
@@ -636,7 +754,10 @@
       "No access restrictions, bring bags"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 814906987,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-42",
@@ -654,7 +775,10 @@
       "Groceries twice per month, bus passes, medication vouchers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741313906,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-43",
@@ -672,7 +796,11 @@
       "No zip limits, visit once weekly, health screenings Thu"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 461436016,
+    "nteeCode": "T22",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-44",
@@ -688,7 +816,11 @@
       "Groceries, household items, limited to once per month"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 932571537,
+    "nteeCode": "K31",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-45",
@@ -704,7 +836,9 @@
       "Free groceries, clothing, household items"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-46",
@@ -720,7 +854,9 @@
       "Emergency food assistance, referral services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-47",
@@ -736,7 +872,11 @@
       "Groceries, fresh produce when available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 260628703,
+    "nteeCode": "X21",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-48",
@@ -752,7 +892,9 @@
       "Central-Austin area food distribution"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-49",
@@ -768,7 +910,10 @@
       "Groceries, personal care items"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741246245,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-50",
@@ -784,7 +929,11 @@
       "Fresh produce, canned goods, dairy products"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 464876309,
+    "nteeCode": "Q20",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-51",
@@ -800,7 +949,9 @@
       "Apartment complex residents and neighbors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-52",
@@ -815,7 +966,11 @@
       "Multiple locations throughout week, check website"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 463072976,
+    "nteeCode": "D99",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-53",
@@ -831,7 +986,9 @@
       "Groceries, hygiene products, baby supplies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-54",
@@ -847,7 +1004,11 @@
       "Groceries, fresh produce, household items"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 393722474,
+    "nteeCode": "B12",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-55",
@@ -863,7 +1024,9 @@
       "Emergency food assistance, referral services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-56",
@@ -879,7 +1042,11 @@
       "Senior citizens and disabled residents priority"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741144638,
+    "nteeCode": "P730",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-57",
@@ -895,7 +1062,11 @@
       "Students and community members welcome"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741143134,
+    "nteeCode": "X20",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-58",
@@ -910,7 +1081,9 @@
       "Free food donations, amount varies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-59",
@@ -925,7 +1098,9 @@
       "Free food donations, amount varies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-60",
@@ -940,7 +1115,9 @@
       "Free food donations, clothing racks available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-61",
@@ -955,7 +1132,9 @@
       "Free food donations, amount varies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-62",
@@ -970,7 +1149,9 @@
       "Free food donations, amount varies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-63",
@@ -987,7 +1168,9 @@
       "Free food donations, amount varies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-64",
@@ -1003,7 +1186,9 @@
       "Emergency shelter for single men and women"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-65",
@@ -1019,7 +1204,9 @@
       "Emergency shelter, case management, employment assistance, child care"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-66",
@@ -1034,7 +1221,9 @@
       "Emergency shelter for parents/guardians with children"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-67",
@@ -1050,7 +1239,10 @@
       "Emergency shelter for recently-arrived immigrants, asylum seekers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742377341,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-68",
@@ -1065,7 +1257,9 @@
       "Youth shelter for ages 14-17 and foster youth in emergency"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-69",
@@ -1081,7 +1275,9 @@
       "Emergency shelter, case management, mail services, day center"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-70",
@@ -1096,7 +1292,9 @@
       "Case management, housing assistance, health services coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-71",
@@ -1112,7 +1310,10 @@
       "Emergency housing assistance, utility assistance, food vouchers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 741909670,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-72",
@@ -1126,7 +1327,11 @@
       "Interfaith Hospitality Network, family shelter rotation among churches"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 756036753,
+    "nteeCode": "A51I",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-73",
@@ -1141,7 +1346,10 @@
       "Shelter and transitional housing for pregnant and parenting adolescents"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 270178272,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-74",
@@ -1155,7 +1363,9 @@
       "Transitional housing with supportive services for elderly people"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-75",
@@ -1169,7 +1379,9 @@
       "Coordinates emergency shelter placements citywide"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-76",
@@ -1184,7 +1396,11 @@
       "Emergency housing assistance, rent/utility help"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 272901548,
+    "nteeCode": "E32",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-77",
@@ -1198,7 +1414,11 @@
       "Emergency shelter assistance, housing navigation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742452519,
+    "nteeCode": "T31Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-78",
@@ -1212,7 +1432,9 @@
       "Coordinated entry system, housing placement assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-79",
@@ -1226,7 +1448,11 @@
       "Emergency housing after disasters, temporary shelter coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 264789907,
+    "nteeCode": "M20",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-80",
@@ -1242,7 +1468,11 @@
       "Affordable housing programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742678601,
+    "nteeCode": "L200",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-81",
@@ -1259,7 +1489,11 @@
       "Housing waiting lists, depends on individual circumstances"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 751155944,
+    "nteeCode": "L20",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-82",
@@ -1275,7 +1509,11 @@
       "Section 8 rental vouchers, housing waiting lists"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 922464530,
+    "nteeCode": "L12",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-83",
@@ -1291,7 +1529,11 @@
       "Affordable housing to prevent/end homelessness"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 900505937,
+    "nteeCode": "C60",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-84",
@@ -1306,7 +1548,9 @@
       "Affordable housing for mothers and children experiencing homelessness"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-85",
@@ -1322,7 +1566,9 @@
       "Coordinated Assessment in person or via hotline"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-86",
@@ -1337,7 +1583,11 @@
       "Assists 4-5 people Fridays 9AM-12PM, sign up for Friday slot"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 871194287,
+    "nteeCode": "O50",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-87",
@@ -1354,7 +1604,9 @@
       "Coordinated assessments, hot meals, benefits assistance, ID help"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-88",
@@ -1369,7 +1621,10 @@
       "Contact SAFEline for confidential CA screening referral"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742320657,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-89",
@@ -1387,7 +1642,10 @@
       "Walk-in clinic for people with no health insurance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 412121149,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-90",
@@ -1401,7 +1659,11 @@
       "Multiple locations Austin/Pflugerville ONLY, scheduling appointments"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 461185754,
+    "nteeCode": "E21",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-91",
@@ -1415,7 +1677,9 @@
       "Locations in Round Rock, Austin, Pflugerville, Jonestown"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-92",
@@ -1429,7 +1693,11 @@
       "Healthcare services, dental for existing patients only"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 237087608,
+    "nteeCode": "E32Z",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-93",
@@ -1445,7 +1713,9 @@
       "Emergency Care"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-94",
@@ -1461,7 +1731,9 @@
       "Walk-in Clinic"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-95",
@@ -1477,7 +1749,10 @@
       "Emergency dental care for low income individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742511974,
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-96",
@@ -1491,7 +1766,11 @@
       "Primary care medical services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 205087010,
+    "nteeCode": "B60",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-97",
@@ -1506,7 +1785,9 @@
       "Hispanic older adults, bilingual doctors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-98",
@@ -1520,7 +1801,9 @@
       "Low-cost dental services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-99",
@@ -1536,7 +1819,9 @@
       "No mammogram in last 12 months, not pregnant/breastfeeding"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "verificationStatus": "unreachable",
+    "verificationConfidence": "none"
   },
   {
     "id": "res-100",
@@ -1550,7 +1835,11 @@
       "Multiple clinic locations, sliding fee scale"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2026-03-26",
+    "ein": 742898888,
+    "nteeCode": "G05",
+    "verificationStatus": "updated",
+    "verificationConfidence": "low"
   },
   {
     "id": "res-101",
@@ -1564,7 +1853,10 @@
       "Multiple locations, some accept uninsured"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-102",
@@ -1578,7 +1870,10 @@
       "Medical assistance program for Travis County residents"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-103",
@@ -1592,7 +1887,10 @@
       "Checkups and healthcare for children and teens"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-104",
@@ -1606,7 +1904,10 @@
       "Find nearby FQHCs providing care regardless of ability to pay"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-105",
@@ -1622,7 +1923,10 @@
       "Case management, testing, financial services for HIV+ individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-106",
@@ -1637,7 +1941,10 @@
       "Free STD testing and treatment, HIV testing, PrEP services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-107",
@@ -1652,7 +1959,10 @@
       "STD testing and treatment, HIV testing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-108",
@@ -1667,7 +1977,10 @@
       "HIV testing, education, case management for Hispanic community"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-109",
@@ -1681,7 +1994,10 @@
       "HIV testing and counseling at multiple locations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-110",
@@ -1695,7 +2011,10 @@
       "Grief counseling services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-111",
@@ -1709,7 +2028,10 @@
       "Mental health counseling"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-112",
@@ -1723,7 +2045,10 @@
       "Counseling services, flexible with co-pays"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-113",
@@ -1737,7 +2062,10 @@
       "No age requirements, sliding fee scale for adults, grants for families with children 17 and under"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-114",
@@ -1751,7 +2079,10 @@
       "Counseling, medication management, basic needs case management for survivors of physical violence"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-115",
@@ -1767,7 +2098,10 @@
       "Mental health care and support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-116",
@@ -1782,7 +2116,10 @@
       "6-month residential program"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-117",
@@ -1798,7 +2135,10 @@
       "Peer support group for addiction recovery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-118",
@@ -1814,7 +2154,10 @@
       "Walk-ins available, specializes in substance abuse, mental health"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-119",
@@ -1830,7 +2173,10 @@
       "Drop-in center for substance users, harm reduction supplies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-120",
@@ -1844,7 +2190,10 @@
       "24/7 confidential treatment referral & info for substance use"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-121",
@@ -1859,7 +2208,10 @@
       "12-step meetings for alcohol addiction"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-122",
@@ -1874,7 +2226,10 @@
       "12-step meetings for drug addiction recovery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-123",
@@ -1888,7 +2243,10 @@
       "12-step recovery program for crystal meth addiction"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-124",
@@ -1902,7 +2260,10 @@
       "12-step program for cocaine and crack addiction"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-125",
@@ -1916,7 +2277,10 @@
       "Support for families and friends of alcoholics"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-126",
@@ -1931,7 +2295,10 @@
       "Intensive outpatient treatment, SMART Recovery meetings"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-127",
@@ -1946,7 +2313,10 @@
       "Residential and outpatient addiction treatment"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-128",
@@ -1961,7 +2331,10 @@
       "Methadone maintenance, outpatient addiction treatment"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-129",
@@ -1976,7 +2349,10 @@
       "Outpatient addiction treatment, medication-assisted treatment"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-130",
@@ -1991,7 +2367,10 @@
       "Inpatient dual diagnosis treatment"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-131",
@@ -2006,7 +2385,10 @@
       "Sober living for men in recovery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-132",
@@ -2020,7 +2402,10 @@
       "Sober living homes for men and women"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-133",
@@ -2034,7 +2419,10 @@
       "Christ-centered recovery program at multiple churches"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-134",
@@ -2049,7 +2437,10 @@
       "Gender-specific addiction treatment and sober living"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-135",
@@ -2063,7 +2454,10 @@
       "Peer support services, recovery coaching"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-136",
@@ -2080,7 +2474,10 @@
       "Driver's licenses, state ID cards"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-137",
@@ -2097,7 +2494,10 @@
       "Driver's licenses, state ID cards"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-138",
@@ -2114,7 +2514,10 @@
       "Social Security cards, benefits"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-139",
@@ -2130,7 +2533,10 @@
       "Government ID help and vouchers for identification retrieval"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-140",
@@ -2144,7 +2550,10 @@
       "Vouchers for identification retrieval fees"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-141",
@@ -2159,7 +2568,10 @@
       "Birth certificates, death certificates, marriage certificates"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-142",
@@ -2174,7 +2586,10 @@
       "Marriage licenses, certified copies of vital records"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-143",
@@ -2189,7 +2604,10 @@
       "ID assistance for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-144",
@@ -2203,7 +2621,10 @@
       "Multiple locations for passport applications and renewals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-145",
@@ -2218,7 +2639,10 @@
       "Legal assistance for obtaining identification documents"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-146",
@@ -2233,7 +2657,10 @@
       "Assistance obtaining documents for immigrants and asylum seekers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-147",
@@ -2247,7 +2674,10 @@
       "Document replacement for immigrants, USCIS applications"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-148",
@@ -2262,7 +2692,10 @@
       "VA ID cards, military records, discharge papers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-149",
@@ -2276,7 +2709,10 @@
       "ID assistance for people reentering from incarceration"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-150",
@@ -2290,7 +2726,10 @@
       "Coordinated ID recovery services for homeless individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-151",
@@ -2305,7 +2744,10 @@
       "Assistance obtaining replacement documents for clients"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-152",
@@ -2320,7 +2762,10 @@
       "Mail services, showers (Women Mon 9:30-12pm), clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-153",
@@ -2336,7 +2781,10 @@
       "Mail, showers 8:30AM-11AM, phone use, device charging"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-154",
@@ -2352,7 +2800,10 @@
       "Showers, meals, men's clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-155",
@@ -2367,7 +2818,10 @@
       "Mobile laundry (1 load/person, max 9lbs, no voucher needed)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-156",
@@ -2380,7 +2834,10 @@
       "Free laundry vouchers at Sunrise Navigation Center (Mon 9AM-12PM) and Violet Storage (Tue 9AM-12PM)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-157",
@@ -2395,7 +2852,10 @@
       "Day center services, case management, phone use, restrooms"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-158",
@@ -2411,7 +2871,10 @@
       "Lockers, charging stations, restrooms, water fountain"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-159",
@@ -2427,7 +2890,10 @@
       "Phone use, restrooms, water, limited storage"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-160",
@@ -2442,7 +2908,10 @@
       "Free wifi, computer access, restrooms, water fountains"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-161",
@@ -2457,7 +2926,10 @@
       "Laundry facilities, community showers, mail services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-162",
@@ -2472,7 +2944,10 @@
       "Showers, laundry, mail, phone use for residents and clients"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-163",
@@ -2486,7 +2961,10 @@
       "Mobile shower trailers during disasters and events"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-164",
@@ -2501,7 +2979,10 @@
       "Showers, laundry access, mail services for program participants"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-165",
@@ -2516,7 +2997,10 @@
       "Showers, laundry, basic hygiene supplies for youth"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-166",
@@ -2531,7 +3015,10 @@
       "Showers, laundry, personal care items for survivors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-167",
@@ -2546,7 +3033,10 @@
       "Showers, laundry, mail for program participants"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-168",
@@ -2560,7 +3050,10 @@
       "Mobile hygiene services, rotating locations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-169",
@@ -2574,7 +3067,10 @@
       "Shower vouchers and transportation assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-170",
@@ -2589,7 +3085,10 @@
       "Hygiene supplies, personal care items distribution"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-171",
@@ -2605,7 +3104,10 @@
       "Bus passes for first 50 people (arrive before 8AM)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-172",
@@ -2621,7 +3123,10 @@
       "Bus passes available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-173",
@@ -2636,7 +3141,10 @@
       "31-day bus passes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-174",
@@ -2651,7 +3159,10 @@
       "Transportation for seniors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-175",
@@ -2666,7 +3177,10 @@
       "Transportation for seniors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-176",
@@ -2681,7 +3195,10 @@
       "Public transportation, route information"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-177",
@@ -2695,7 +3212,10 @@
       "Discounted bus passes for seniors, students, and people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-178",
@@ -2709,7 +3229,10 @@
       "Medicaid transportation to medical appointments"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-179",
@@ -2723,7 +3246,10 @@
       "Project Connect transit improvements, accessibility services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-180",
@@ -2737,7 +3263,10 @@
       "Transportation to treatment appointments and meetings"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-181",
@@ -2751,7 +3280,10 @@
       "Medical transportation for Community Care patients"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-182",
@@ -2765,7 +3297,10 @@
       "Transportation services for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-183",
@@ -2779,7 +3314,10 @@
       "Taxi service, wheelchair accessible vehicles available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-184",
@@ -2793,7 +3331,10 @@
       "Bike share program, low-income discount available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-185",
@@ -2806,7 +3347,10 @@
       "Reduced-rate rides for eligible low-income users"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-186",
@@ -2819,7 +3363,10 @@
       "Healthcare transportation coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-187",
@@ -2833,7 +3380,10 @@
       "Airport shuttle service, some free routes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-188",
@@ -2847,7 +3397,10 @@
       "Regional bus service to surrounding counties"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-189",
@@ -2862,7 +3415,10 @@
       "Long-distance bus travel, reduced fares available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-190",
@@ -2876,7 +3432,10 @@
       "Low-cost intercity bus service"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-191",
@@ -2892,7 +3451,10 @@
       "Women's clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-192",
@@ -2908,7 +3470,10 @@
       "Men's clothing closet"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-193",
@@ -2926,7 +3491,10 @@
       "Thrift store, donation drop-off"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-194",
@@ -2942,7 +3510,10 @@
       "Various clothing from donations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-195",
@@ -2957,7 +3528,10 @@
       "Professional women's clothing (appointment only)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-196",
@@ -2973,7 +3547,10 @@
       "Free clothes market in parking lot"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-197",
@@ -2987,7 +3564,10 @@
       "Multiple locations, affordable clothing, free vouchers available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-198",
@@ -3002,7 +3582,10 @@
       "Affordable clothing, vouchers for emergency needs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-199",
@@ -3016,7 +3599,10 @@
       "Free professional and casual clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-200",
@@ -3031,7 +3617,10 @@
       "Free clothing for residents and community members"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-201",
@@ -3046,7 +3635,10 @@
       "Free clothing for youth and young adults"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-202",
@@ -3061,7 +3653,10 @@
       "Free clothing for domestic violence survivors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-203",
@@ -3076,7 +3671,10 @@
       "Clothing vouchers and direct assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-204",
@@ -3091,7 +3689,10 @@
       "Professional and casual clothing for people in recovery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-205",
@@ -3105,7 +3706,10 @@
       "Professional attire for job interviews and work"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-206",
@@ -3119,7 +3723,10 @@
       "Professional clothing for formerly incarcerated women"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-207",
@@ -3134,7 +3741,10 @@
       "Emergency clothing assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-208",
@@ -3148,7 +3758,10 @@
       "Seasonal clothing assistance, winter coats"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-209",
@@ -3162,7 +3775,10 @@
       "Free winter coat distribution at multiple locations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-210",
@@ -3176,7 +3792,10 @@
       "Annual clothing drives for children and students"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-211",
@@ -3190,7 +3809,10 @@
       "Mobile clothing distribution with food trucks"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-212",
@@ -3206,7 +3828,10 @@
       "Free legal assistance to crime victims and sexual assault survivors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-213",
@@ -3222,7 +3847,10 @@
       "Assistance with rental and landlord issues"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-214",
@@ -3240,7 +3868,10 @@
       "Free civil legal assistance: housing, employment, public benefits, civil rights"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-215",
@@ -3256,7 +3887,10 @@
       "SSDI, SSI, TANF, food stamps, camping tickets, unemployment, veterans benefits"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-216",
@@ -3270,7 +3904,10 @@
       "Eviction legal assistance (phone lines busy, keep calling)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-217",
@@ -3285,7 +3922,10 @@
       "Pro bono legal assistance, family law, immigration, housing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-218",
@@ -3300,7 +3940,10 @@
       "Immigration law, asylum, citizenship, family reunification"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-219",
@@ -3315,7 +3958,10 @@
       "Criminal justice reform, bail reform, indigent defense"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-220",
@@ -3330,7 +3976,10 @@
       "Workers' rights, wage theft, workplace safety, immigration"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-221",
@@ -3345,7 +3994,10 @@
       "Crime victims' rights, sexual assault survivors, trafficking victims"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-222",
@@ -3360,7 +4012,10 @@
       "Legal advocacy for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-223",
@@ -3375,7 +4030,10 @@
       "Low-wage workers' rights, farmworker advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-224",
@@ -3390,7 +4048,10 @@
       "Public interest law, systemic advocacy, policy reform"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-225",
@@ -3405,7 +4066,10 @@
       "Civil liberties, constitutional rights, discrimination cases"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-226",
@@ -3420,7 +4084,10 @@
       "Legal assistance for UT students"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-227",
@@ -3435,7 +4102,10 @@
       "Legal research assistance, self-help resources"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-228",
@@ -3449,7 +4119,10 @@
       "Attorney referrals, reduced-fee consultations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-229",
@@ -3463,7 +4136,10 @@
       "Free legal assistance referrals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-230",
@@ -3477,7 +4153,10 @@
       "Free legal advice hotline (first Tuesday of each month)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-231",
@@ -3491,7 +4170,10 @@
       "Consumer protection, debt collection, bankruptcy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-232",
@@ -3505,7 +4187,10 @@
       "Legal assistance for veterans and their families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-233",
@@ -3518,7 +4203,10 @@
       "Employment assistance, job training programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-234",
@@ -3533,7 +4221,10 @@
       "Employment specialist on duty M-Th 2PM-8PM, Fri-Sat 11AM-4PM, computer lab with skills classes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-235",
@@ -3551,7 +4242,10 @@
       "Equip women in need for life and employment"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-236",
@@ -3565,7 +4259,10 @@
       "ESL classes via Zoom, morning/afternoon/evening classes available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-237",
@@ -3583,7 +4280,10 @@
       "In-person and online morning/evening classes, free childcare"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-238",
@@ -3597,7 +4297,10 @@
       "Career counseling, job placement, resume assistance, interview prep"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-239",
@@ -3612,7 +4315,10 @@
       "Career counseling, job fairs, networking events (community access)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-240",
@@ -3626,7 +4332,10 @@
       "Part-time employment opportunities for adults 55+"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-241",
@@ -3640,7 +4349,10 @@
       "Entrepreneurship training for adults 50+"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-242",
@@ -3655,7 +4367,10 @@
       "Free education and job training for ages 16-24"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-243",
@@ -3669,7 +4384,10 @@
       "Workforce development, employer connections, skills training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-244",
@@ -3683,7 +4401,10 @@
       "Technology training, digital literacy, certification programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-245",
@@ -3696,7 +4417,10 @@
       "Multiple agencies: Manpower (512-477-7373), Kelly Services (512-477-7272), Adecco (512-476-6336)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-246",
@@ -3711,7 +4435,10 @@
       "One-stop employment services, training programs, childcare assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-247",
@@ -3726,7 +4453,10 @@
       "Employment services, Spanish-speaking counselors available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-248",
@@ -3741,7 +4471,10 @@
       "Career coaching, interview skills, professional development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-249",
@@ -3756,7 +4489,10 @@
       "Job placement, skills training, entrepreneurship support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-250",
@@ -3770,7 +4506,10 @@
       "Healthcare career training, job placement, financial support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-251",
@@ -3784,7 +4523,10 @@
       "Job fairs, networking, small business development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-252",
@@ -3798,7 +4540,10 @@
       "Professional development, networking, business opportunities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-253",
@@ -3812,7 +4557,10 @@
       "Nonprofit job opportunities, volunteer-to-hire programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-254",
@@ -3826,7 +4574,10 @@
       "Small business mentoring, startup resources"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-255",
@@ -3840,7 +4591,10 @@
       "Nutrition assistance for children under 5, pregnant/breastfeeding women, 16 sites in Austin"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-256",
@@ -3855,7 +4609,10 @@
       "Services for children, expecting parents, parents of young kids"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-257",
@@ -3869,7 +4626,10 @@
       "South Austin: 512-351-4660, Downtown: 512-477-5846, Central: 512-477-5846, North: 512-331-1288"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-258",
@@ -3886,7 +4646,10 @@
       "School enrollment, tutoring, supplies, clothing, summer camp, child care for homeless families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-259",
@@ -3901,7 +4664,10 @@
       "Mental health services for children, family therapy, parenting classes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-260",
@@ -3915,7 +4681,10 @@
       "Family support services, parenting education, childcare assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-261",
@@ -3930,7 +4699,10 @@
       "Child custody mediation, parenting classes, family counseling"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-262",
@@ -3944,7 +4716,10 @@
       "Child protective services, foster care, adoption services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-263",
@@ -3959,7 +4734,10 @@
       "Emergency shelter, foster care, adoption, family preservation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-264",
@@ -3974,7 +4752,10 @@
       "Early childhood mental health, trauma services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-265",
@@ -3988,7 +4769,10 @@
       "Early childhood education, family support, nutrition"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-266",
@@ -4002,7 +4786,10 @@
       "Before/after school care, summer camps, scholarships available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-267",
@@ -4016,7 +4803,10 @@
       "After-school programs, homework help, meals, transportation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-268",
@@ -4030,7 +4820,10 @@
       "School-based family services, case management"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-269",
@@ -4045,7 +4838,10 @@
       "Housing for families of hospitalized children"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-270",
@@ -4059,7 +4855,10 @@
       "Wish granting for children with critical illnesses"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-271",
@@ -4074,7 +4873,10 @@
       "Services for children with disabilities and their families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-272",
@@ -4089,7 +4891,10 @@
       "Counseling and support for children affected by domestic violence"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-273",
@@ -4104,7 +4909,10 @@
       "Family therapy, children's groups, parenting in recovery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-274",
@@ -4118,7 +4926,10 @@
       "Parenting classes, family strengthening, child development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-275",
@@ -4132,7 +4943,10 @@
       "Parent support groups, child abuse prevention"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-276",
@@ -4146,7 +4960,10 @@
       "Support groups and resources for single parents"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-277",
@@ -4160,7 +4977,10 @@
       "Free diapers and supplies for families in need"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-278",
@@ -4175,7 +4995,10 @@
       "Serves older adults, people with disabilities, caregivers with variety of services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-279",
@@ -4189,7 +5012,10 @@
       "Meal delivery, sliding fee scale for in-home care"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-280",
@@ -4204,7 +5030,10 @@
       "Medical equipment lending program, accepts donations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-281",
@@ -4218,7 +5047,10 @@
       "Roommate matching for elderly"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-282",
@@ -4232,7 +5064,10 @@
       "Ages 55+: 15-20lbs nonperishable groceries, Ages 60+: 25-30lbs groceries"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-283",
@@ -4246,7 +5081,10 @@
       "Information and referral services for older adults"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-284",
@@ -4261,7 +5099,10 @@
       "Emergency assistance, food vouchers, utility help for seniors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-285",
@@ -4275,7 +5116,10 @@
       "Advocacy, volunteer opportunities, tax preparation assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-286",
@@ -4289,7 +5133,10 @@
       "Multiple locations offering meals, activities, transportation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-287",
@@ -4303,7 +5150,10 @@
       "Medical transportation for seniors, wheelchair accessible"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-288",
@@ -4318,7 +5168,10 @@
       "Fitness, computer classes, social activities for 50+"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-289",
@@ -4332,7 +5185,10 @@
       "Adult day care, respite care, caregiver support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-290",
@@ -4346,7 +5202,10 @@
       "Home-delivered meals, wellness checks, pet food delivery"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-291",
@@ -4360,7 +5219,10 @@
       "Fresh produce coupons for low-income seniors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-292",
@@ -4374,7 +5236,10 @@
       "Medicare enrollment, benefits screening, SNAP assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-293",
@@ -4388,7 +5253,10 @@
       "Support groups, education, respite care"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-294",
@@ -4402,7 +5270,10 @@
       "Free legal advice for Texans 60+"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-295",
@@ -4416,7 +5287,10 @@
       "Financial abuse prevention, investigation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-296",
@@ -4430,7 +5304,10 @@
       "Support groups, resources for kinship caregivers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-297",
@@ -4444,7 +5321,10 @@
       "Volunteer companions for isolated seniors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-298",
@@ -4458,7 +5338,10 @@
       "In-home care services, companionship (sliding scale available)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-299",
@@ -4472,7 +5355,10 @@
       "Emergency rental and utility assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-300",
@@ -4485,7 +5371,10 @@
       "Austin Energy bills only, clients call providers directly"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-301",
@@ -4499,7 +5388,10 @@
       "Utility assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-302",
@@ -4513,7 +5405,10 @@
       "Austin Energy customers only (call only, no text/walk-ins)"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-303",
@@ -4527,7 +5422,10 @@
       "Information and referrals to community resources"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-304",
@@ -4541,7 +5439,10 @@
       "Budget billing, payment assistance, energy efficiency programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-305",
@@ -4555,7 +5456,10 @@
       "Bill payment assistance, budget billing, energy efficiency rebates"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-306",
@@ -4569,7 +5473,10 @@
       "Payment plans, utility assistance, leak adjustment program"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-307",
@@ -4583,7 +5490,10 @@
       "LIHEAP energy assistance, weatherization assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-308",
@@ -4597,7 +5507,10 @@
       "Emergency utility assistance, weatherization"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-309",
@@ -4612,7 +5525,10 @@
       "Emergency financial assistance, rent/utility help"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-310",
@@ -4626,7 +5542,10 @@
       "Reduced rates for qualified low-income customers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-311",
@@ -4640,7 +5559,10 @@
       "Bill payment assistance for natural gas customers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-312",
@@ -4654,7 +5576,10 @@
       "Energy assistance fund for qualifying customers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-313",
@@ -4668,7 +5593,10 @@
       "Emergency assistance for rent, utilities, food"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-314",
@@ -4682,7 +5610,10 @@
       "Financial assistance for basic needs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-315",
@@ -4696,7 +5627,10 @@
       "COVID-19 related rental and utility assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-316",
@@ -4710,7 +5644,10 @@
       "Tenant-based rental assistance, emergency assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-317",
@@ -4724,7 +5661,10 @@
       "Coordinated emergency assistance programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-318",
@@ -4738,7 +5678,10 @@
       "Emergency rental assistance, utility assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-319",
@@ -4752,7 +5695,10 @@
       "Waste and recycling services, bulky item pickup, hazardous waste disposal"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-320",
@@ -4766,7 +5712,10 @@
       "Property code violations, housing conditions, neighborhood issues"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-321",
@@ -4780,7 +5729,10 @@
       "Civil process, warrant service, community policing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-322",
@@ -4795,7 +5747,10 @@
       "Traffic tickets, municipal violations, payment plans"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-323",
@@ -4809,7 +5764,10 @@
       "Vehicle registration, titles, license plates"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-324",
@@ -4824,7 +5782,10 @@
       "Pet adoption, licensing, animal control, low-cost services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-325",
@@ -4838,7 +5799,10 @@
       "Paratransit services for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-326",
@@ -4852,7 +5816,10 @@
       "Fire safety education, smoke detector installation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-327",
@@ -4866,7 +5833,10 @@
       "Community policing, neighborhood safety, crime prevention"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-328",
@@ -4880,7 +5850,10 @@
       "Reentry services, halfway houses, parole support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-329",
@@ -4894,7 +5867,10 @@
       "Emergency medical services, community paramedicine"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-330",
@@ -4908,7 +5884,10 @@
       "Regional planning, workforce development, aging services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-331",
@@ -4922,7 +5901,10 @@
       "Property tax exemptions, protests, assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-332",
@@ -4936,7 +5918,10 @@
       "Immunizations, health education, disease prevention"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-333",
@@ -4950,7 +5935,10 @@
       "Alternative court program for veterans with charges"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-334",
@@ -4967,7 +5955,10 @@
       "Independent living services for persons with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-335",
@@ -4980,7 +5971,10 @@
       "Housing assistance and mutual aid for LGBTQ+ individuals and people of color"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-336",
@@ -4996,7 +5990,10 @@
       "Case management, testing, financial services for HIV+ individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-337",
@@ -5010,7 +6007,10 @@
       "Crisis support for transgender individuals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-338",
@@ -5024,7 +6024,10 @@
       "Crisis support for LGBTQ+ youth"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-339",
@@ -5038,7 +6041,10 @@
       "Serves LGBTQ youth, 31-day bus passes available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-340",
@@ -5053,7 +6059,10 @@
       "VA benefits assistance, claims filing, disability ratings"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-341",
@@ -5068,7 +6077,10 @@
       "Counseling, readjustment services for combat veterans"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-342",
@@ -5083,7 +6095,10 @@
       "Veteran support, benefits assistance, community"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-343",
@@ -5099,7 +6114,10 @@
       "Veteran support services, advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-344",
@@ -5114,7 +6132,10 @@
       "Medical care, mental health services for veterans"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-345",
@@ -5128,7 +6149,10 @@
       "Transportation to VA appointments, benefits assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-346",
@@ -5142,7 +6166,10 @@
       "Custom homes for wounded, ill, and injured veterans"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-347",
@@ -5158,7 +6185,10 @@
       "Emergency shelter for recently-arrived immigrants, asylum seekers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-348",
@@ -5173,7 +6203,10 @@
       "Immigration legal services, citizenship classes, interpretation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-349",
@@ -5187,7 +6220,10 @@
       "Low-cost immigration legal assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-350",
@@ -5202,7 +6238,10 @@
       "Legal services for immigrants and refugees"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-351",
@@ -5216,7 +6255,10 @@
       "Immigration legal representation referrals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-352",
@@ -5230,7 +6272,10 @@
       "Immigration counseling, citizenship preparation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-353",
@@ -5245,7 +6290,10 @@
       "Youth shelter for ages 14-17 and foster youth in emergency"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-354",
@@ -5260,7 +6308,10 @@
       "Shelter, counseling, legal advocacy for youth escaping violence"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-355",
@@ -5274,7 +6325,10 @@
       "After-school programs, mentoring, academic support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-356",
@@ -5288,7 +6342,10 @@
       "Environmental education, job training for youth"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-357",
@@ -5302,7 +6359,10 @@
       "Youth mentoring programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-358",
@@ -5316,7 +6376,10 @@
       "Leadership development, advocacy training for youth"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-359",
@@ -5330,7 +6393,10 @@
       "Sports leagues, camps, recreational activities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-360",
@@ -5344,7 +6410,10 @@
       "In-school support services, mentoring, case management"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-361",
@@ -5359,7 +6428,10 @@
       "Independent living services, advocacy, peer support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-362",
@@ -5374,7 +6446,10 @@
       "Disability services, job training, transportation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-363",
@@ -5389,7 +6464,10 @@
       "Services for children with disabilities and their families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-364",
@@ -5403,7 +6481,10 @@
       "Advocacy, information, services for people with intellectual disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-365",
@@ -5417,7 +6498,10 @@
       "Vocational rehabilitation, job placement, training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-366",
@@ -5431,7 +6515,10 @@
       "Job training and placement for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-367",
@@ -5446,7 +6533,10 @@
       "Independent living services for surrounding counties"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-368",
@@ -5462,7 +6552,10 @@
       "Hot breakfast, hygiene, clothing, support group, bus passes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-369",
@@ -5478,7 +6571,10 @@
       "Boxed dinners, wifi & outlets available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-370",
@@ -5492,7 +6588,10 @@
       "Utility assistance, emergency aid"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-371",
@@ -5508,7 +6607,10 @@
       "Food pantry, household supplies, vegetables, clothing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-372",
@@ -5524,7 +6626,10 @@
       "Groceries, bus passes, medication vouchers"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-373",
@@ -5539,7 +6644,10 @@
       "Food pantry, no access restrictions"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-374",
@@ -5556,7 +6664,10 @@
       "Coordinated assessments, hot meals, benefits assistance, ID help"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-375",
@@ -5571,7 +6682,10 @@
       "Affordable housing for mothers and children experiencing homelessness"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-376",
@@ -5586,7 +6700,10 @@
       "12 centers in Austin/Travis County, food, shelter, clothing, tutoring, medical services, WIC"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-377",
@@ -5601,7 +6718,10 @@
       "Recreation programs, community events, meeting space"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-378",
@@ -5616,7 +6736,10 @@
       "Fitness, sports programs, community activities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-379",
@@ -5630,7 +6753,10 @@
       "Culturally appropriate services for Asian families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-380",
@@ -5645,7 +6771,10 @@
       "Cultural programs, community events, meeting space"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-381",
@@ -5660,7 +6789,10 @@
       "Cultural center, genealogy resources, community programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-382",
@@ -5674,7 +6806,10 @@
       "ESL classes via Zoom, morning/afternoon/evening classes available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-383",
@@ -5690,7 +6825,10 @@
       "In-person and online classes, free childcare"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-384",
@@ -5705,7 +6843,10 @@
       "School enrollment, tutoring, supplies, clothing, summer camp, child care for homeless families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-385",
@@ -5719,7 +6860,10 @@
       "Adult literacy, ESL classes, computer training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-386",
@@ -5733,7 +6877,10 @@
       "Adult education, GED preparation, job skills"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-387",
@@ -5747,7 +6894,10 @@
       "GED, ESL, workforce training, continuing education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-388",
@@ -5762,7 +6912,10 @@
       "High school diploma program for adults"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-389",
@@ -5777,7 +6930,10 @@
       "Job search assistance, skills training, unemployment benefits"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-390",
@@ -5791,7 +6947,10 @@
       "Certificate programs, job training, continuing education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-391",
@@ -5806,7 +6965,10 @@
       "Job training, placement services, life skills classes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-392",
@@ -5821,7 +6983,10 @@
       "Job training, entrepreneurship programs, workforce development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-393",
@@ -5836,7 +7001,10 @@
       "Career training for healthcare, IT, and advanced manufacturing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-394",
@@ -5850,7 +7018,10 @@
       "Pre-apprenticeship construction training, job placement"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-395",
@@ -5864,7 +7035,10 @@
       "Job training and support for formerly incarcerated women"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-396",
@@ -5878,7 +7052,10 @@
       "Manufacturing and logistics training, apprenticeships"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-397",
@@ -5892,7 +7069,10 @@
       "Veteran job training and placement services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-398",
@@ -5906,7 +7086,10 @@
       "Job training and placement for people with disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-399",
@@ -5920,7 +7103,10 @@
       "Free financial counseling, credit repair, budgeting"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-400",
@@ -5934,7 +7120,10 @@
       "Debt management, bankruptcy counseling, homebuyer education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-401",
@@ -5948,7 +7137,10 @@
       "Financial literacy, first-time homebuyer programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-402",
@@ -5962,7 +7154,10 @@
       "Financial coaching, credit building, savings programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-403",
@@ -5976,7 +7171,10 @@
       "Financial education, credit counseling, tax preparation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-404",
@@ -5990,7 +7188,10 @@
       "Financial coaching for women, credit building"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-405",
@@ -6004,7 +7205,10 @@
       "Financial education, small business lending"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-406",
@@ -6018,7 +7222,10 @@
       "Homebuyer education, down payment assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-407",
@@ -6032,7 +7239,10 @@
       "Free computer and internet access at all library locations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-408",
@@ -6046,7 +7256,10 @@
       "Low-cost internet access, digital literacy training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-409",
@@ -6060,7 +7273,10 @@
       "Affordable computers, low-cost internet for low-income families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-410",
@@ -6075,7 +7291,10 @@
       "Computer training, refurbished computer sales"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-411",
@@ -6089,7 +7308,10 @@
       "Digital literacy training, device access programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-412",
@@ -6103,7 +7325,10 @@
       "After-hours computer lab access, digital skills training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-413",
@@ -6118,7 +7343,10 @@
       "Technology training for seniors, computer classes"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-414",
@@ -6132,7 +7360,10 @@
       "Technology training for Latina youth and families"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-415",
@@ -6147,7 +7378,10 @@
       "Free pet food for families in need"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-416",
@@ -6162,7 +7396,10 @@
       "Low-cost veterinary services, pet adoption"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-417",
@@ -6176,7 +7413,10 @@
       "Free spay/neuter for low-income pet owners"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-418",
@@ -6190,7 +7430,10 @@
       "Emergency pet care assistance, food bank"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-419",
@@ -6205,7 +7448,10 @@
       "Low-cost veterinary services, pet supplies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-420",
@@ -6219,7 +7465,10 @@
       "Mobile veterinary services, vaccination clinics"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-421",
@@ -6233,7 +7482,10 @@
       "Emergency pet care for domestic violence survivors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-422",
@@ -6247,7 +7499,10 @@
       "Animal cruelty investigations, emergency pet assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-423",
@@ -6261,7 +7516,10 @@
       "Activated when temperature drops below 35°F"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-424",
@@ -6275,7 +7533,10 @@
       "Additional shelter capacity during weather emergencies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-425",
@@ -6289,7 +7550,10 @@
       "Disaster response, emergency supplies, temporary housing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-426",
@@ -6303,7 +7567,10 @@
       "Emergency shelter, disaster relief, emergency supplies"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-427",
@@ -6317,7 +7584,10 @@
       "Weather alerts, evacuation assistance, emergency coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-428",
@@ -6331,7 +7601,10 @@
       "Power outage reports, emergency power assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-429",
@@ -6345,7 +7618,10 @@
       "Community disaster preparedness, emergency response training"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-430",
@@ -6359,7 +7635,10 @@
       "Emergency assistance during natural disasters"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-431",
@@ -6373,7 +7652,10 @@
       "Recreation centers, sports leagues, community programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-432",
@@ -6387,7 +7669,10 @@
       "Fitness programs, childcare, youth programs, financial assistance available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-433",
@@ -6401,7 +7686,10 @@
       "After-school programs, summer camps, youth development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-434",
@@ -6415,7 +7703,10 @@
       "Community events, park programs, volunteer opportunities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-435",
@@ -6429,7 +7720,10 @@
       "Senior adult education and social programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-436",
@@ -6443,7 +7737,10 @@
       "Low-cost tennis programs, youth development through sports"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-437",
@@ -6457,7 +7754,10 @@
       "Therapeutic recreation for trauma survivors"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-438",
@@ -6471,7 +7771,10 @@
       "Sports programs for individuals with intellectual disabilities"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-439",
@@ -6485,7 +7788,10 @@
       "Adaptive rowing, youth programs, scholarships available"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-440",
@@ -6499,7 +7805,10 @@
       "SNAP, TANF, Medicaid, CHIP applications and renewals"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-441",
@@ -6513,7 +7822,10 @@
       "Local assistance programs, emergency aid"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-442",
@@ -6528,7 +7840,10 @@
       "Social Security benefits, disability applications, Medicare"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-443",
@@ -6542,7 +7857,10 @@
       "Child protective services, adult protective services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-444",
@@ -6556,7 +7874,10 @@
       "Local government assistance, constituent services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-445",
@@ -6570,7 +7891,10 @@
       "County services, public assistance programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-446",
@@ -6584,7 +7908,10 @@
       "Unemployment benefits, job training, workforce development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-447",
@@ -6598,7 +7925,10 @@
       "Veterans benefits, healthcare, disability compensation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-448",
@@ -6612,7 +7942,10 @@
       "Tax preparation help, EITC, child tax credit assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-449",
@@ -6626,7 +7959,10 @@
       "Home repairs for low-income homeowners, accessibility modifications"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-450",
@@ -6641,7 +7977,10 @@
       "Affordable building materials, home repair assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-451",
@@ -6656,7 +7995,10 @@
       "Home repairs, handicap access, emergency plumbing/electrical, energy efficiency"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-452",
@@ -6670,7 +8012,10 @@
       "Free home repairs for low-income homeowners and nonprofits"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-453",
@@ -6684,7 +8029,10 @@
       "Energy efficiency improvements, weatherization assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-454",
@@ -6698,7 +8046,10 @@
       "Annual home repair event, volunteer-based repairs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-455",
@@ -6712,7 +8063,10 @@
       "Housing rehabilitation programs, accessibility modifications"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-456",
@@ -6726,7 +8080,10 @@
       "Home accessibility assessments, modification assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-457",
@@ -6740,7 +8097,10 @@
       "Multiple community centers offering various support services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-458",
@@ -6754,7 +8114,10 @@
       "Community advocacy, tenant rights, neighborhood organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-459",
@@ -6768,7 +8131,10 @@
       "Community organizing, resource coordination, advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-460",
@@ -6782,7 +8148,10 @@
       "Community development, housing initiatives"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-461",
@@ -6796,7 +8165,10 @@
       "Community planning, neighborhood improvements"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-462",
@@ -6810,7 +8182,10 @@
       "Community organizing, resource development"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-463",
@@ -6824,7 +8199,10 @@
       "Neighborhood revitalization, community programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-464",
@@ -6838,7 +8216,10 @@
       "Community gardening, fresh food access, education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-465",
@@ -6853,7 +8234,10 @@
       "Tool lending, repair cafes, skill sharing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-466",
@@ -6867,7 +8251,10 @@
       "Emergency preparedness, community organizing, climate resilience"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-467",
@@ -6880,7 +8267,10 @@
       "Grassroots community support, resource sharing, emergency assistance"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-468",
@@ -6894,7 +8284,10 @@
       "Community safety programs, crime prevention"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-469",
@@ -6908,7 +8301,10 @@
       "Affordable housing development, anti-displacement work"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-470",
@@ -6923,7 +8319,10 @@
       "Educational tours, volunteer opportunities, community engagement"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-471",
@@ -6937,7 +8336,10 @@
       "Housing advocacy, tenant organizing, policy reform"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-472",
@@ -6951,7 +8353,10 @@
       "Criminal justice reform, community organizing, advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-473",
@@ -6966,7 +8371,10 @@
       "Worker organizing, policy advocacy, community education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-474",
@@ -6980,7 +8388,10 @@
       "Faith-based organizing, social justice advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-475",
@@ -6994,7 +8405,10 @@
       "Immigrant rights advocacy, worker protection, community organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-476",
@@ -7009,7 +8423,10 @@
       "Community organizing, voter engagement, policy advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-477",
@@ -7024,7 +8441,10 @@
       "Fair housing advocacy, discrimination investigations"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-478",
@@ -7038,7 +8458,10 @@
       "Resource coordination, information sharing, referral network"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-479",
@@ -7052,7 +8475,10 @@
       "Recovery support coordination, peer services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-480",
@@ -7066,7 +8492,10 @@
       "Food justice advocacy, policy coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-481",
@@ -7080,7 +8509,10 @@
       "Housing advocacy, policy research, community organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-482",
@@ -7094,7 +8526,10 @@
       "Environmental justice, community gardens, sustainability education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-483",
@@ -7108,7 +8543,10 @@
       "Interfaith advocacy, community organizing, social justice"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-484",
@@ -7122,7 +8560,10 @@
       "Community health advocacy, health equity initiatives"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-485",
@@ -7136,7 +8577,10 @@
       "Digital equity advocacy, technology access programs"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-486",
@@ -7150,7 +8594,10 @@
       "Transportation justice, public transit advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-487",
@@ -7164,7 +8611,10 @@
       "Land use advocacy, gentrification resistance, community control"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-488",
@@ -7178,7 +8628,10 @@
       "Anti-gentrification organizing, tenant protection advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-489",
@@ -7192,7 +8645,10 @@
       "Criminal justice reform, reentry support advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-490",
@@ -7206,7 +8662,10 @@
       "Immigrant rights advocacy, policy coordination"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-491",
@@ -7220,7 +8679,10 @@
       "Trauma-informed community support, healing circles"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-492",
@@ -7235,7 +8697,10 @@
       "Prison abolition organizing, immigrant detention advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-493",
@@ -7249,7 +8714,10 @@
       "Environmental advocacy, climate justice, community education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-494",
@@ -7263,7 +8731,10 @@
       "Community-controlled development, cooperative economics"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-495",
@@ -7277,7 +8748,10 @@
       "Cooperative development, worker ownership, economic democracy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-496",
@@ -7291,7 +8765,10 @@
       "Community-based arts programs, cultural organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-497",
@@ -7305,7 +8782,10 @@
       "Community health, alternative healing, sliding scale services"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-498",
@@ -7318,7 +8798,10 @@
       "Community healing, transformative justice, collective care"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-499",
@@ -7332,7 +8815,10 @@
       "Free food distribution, community organizing, mutual aid"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-500",
@@ -7345,7 +8831,10 @@
       "Gift economy events, resource sharing, community building"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-501",
@@ -7359,7 +8848,10 @@
       "Time banking, skill sharing, community currency"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-502",
@@ -7373,7 +8865,10 @@
       "Community gardens coordination, urban agriculture support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-503",
@@ -7388,7 +8883,10 @@
       "Community bike shop, bike repair education, transportation justice"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-504",
@@ -7402,7 +8900,10 @@
       "Indigenous community support, cultural programming"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-505",
@@ -7416,7 +8917,10 @@
       "Community development, affordable housing, neighborhood organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-506",
@@ -7430,7 +8934,10 @@
       "Tenant organizing, rent strike support, housing justice advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-507",
@@ -7445,7 +8952,10 @@
       "Tiny home community, housing support, dignity village model"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-508",
@@ -7459,7 +8969,10 @@
       "Mobile healthcare, street-based medical care, harm reduction"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-509",
@@ -7473,7 +8986,10 @@
       "Housing preservation, eviction prevention, housing policy advocacy"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-510",
@@ -7487,7 +9003,10 @@
       "Needle exchange, overdose prevention, safe use education"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-511",
@@ -7501,7 +9020,10 @@
       "Community-controlled land, affordable housing preservation"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-512",
@@ -7515,7 +9037,10 @@
       "Climate justice organizing, youth environmental activism"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-513",
@@ -7530,7 +9055,10 @@
       "Criminal justice reform, police accountability, community safety"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-514",
@@ -7544,7 +9072,10 @@
       "Affordable housing development, community organizing"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   },
   {
     "id": "res-515",
@@ -7557,6 +9088,9 @@
       "Emergency assistance coordination, disaster response, community support"
     ],
     "eligibility": [],
-    "lastVerified": "2025-08-28"
+    "lastVerified": "2025-08-28",
+    "verificationStatus": "unverified",
+    "verificationConfidence": "none",
+    "verificationNote": "Community sourced — not yet independently verified"
   }
 ]

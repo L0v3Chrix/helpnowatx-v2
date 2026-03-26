@@ -2,6 +2,39 @@
 
 All notable changes to Help Now ATX v2 will be documented in this file.
 
+---
+
+## [Unreleased] — 2026-03-26
+
+### 🔍 Data Integrity & Transparency Pass
+
+**Principle: Accuracy over speed. Never publish false confidence.**
+
+#### Changed
+- `data/resources.json` — 415 previously unprocessed records now explicitly marked `verificationStatus: "unverified"` with note: "Community sourced — not yet independently verified"
+- `components/SiteFooter.tsx` — Removed false "516+ verified resources, updated daily" copy. Replaced with honest "515 resources — verification in progress."
+- `components/SiteFooter.tsx` — Added sitewide amber transparency notice with accurate verification counts
+- `components/ResourceCard.tsx` — Added `VerificationBadge` component showing status on every card (Verified / Partially Verified / Unreachable / Unverified)
+- `types/resource.ts` — Added `VerificationStatus`, `VerificationConfidence` types and new fields: `verificationStatus`, `verificationConfidence`, `verificationNote`, `verificationSources`, `contactEmail`, `websiteSource`
+
+#### Added
+- `PROJECT.md` — Master project document: client info, data state, directory structure, key decisions, rules
+- `ROADMAP.md` — Phased work plan: Phase 0 (complete), Phase 1 (pipeline rebuild), Phase 2 (UX), Phase 3 (staff dashboard)
+
+#### Fixed
+- Disabled looping HFF Deep Verification Monitor cron job (was re-announcing same data every 15 min)
+
+#### Current Verification State
+| Status | Count |
+|--------|-------|
+| ✅ verified | 6 |
+| 🔄 updated (partial) | 56 |
+| ❌ unreachable | 38 |
+| ⬜ unverified | 415 |
+| **Total** | **515** |
+
+---
+
 ## [2.0.0] - 2026-01-28
 
 ### 🎉 Complete Rebuild

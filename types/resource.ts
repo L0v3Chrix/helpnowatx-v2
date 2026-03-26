@@ -10,6 +10,14 @@ export type Category =
   | "shelter"
   | "sober-living";
 
+export type VerificationStatus =
+  | "verified"    // Independently confirmed across 3+ sources
+  | "updated"     // Partially confirmed (IRS/ProPublica match, low confidence)
+  | "unreachable" // Could not reach org or confirm existence
+  | "unverified"; // Community sourced — not yet independently verified
+
+export type VerificationConfidence = "high" | "medium" | "low" | "none";
+
 export interface Resource {
   id: string;
   name: string;
@@ -23,12 +31,19 @@ export interface Resource {
   phone?: string;
   website?: string;
   email?: string;
+  contactEmail?: string;
   hours?: string;
   services: string[];
   eligibility?: string[];
   notes?: string;
   lastVerified?: string;
   region?: "north" | "south" | "east" | "west" | "central";
+  // Verification fields
+  verificationStatus?: VerificationStatus;
+  verificationConfidence?: VerificationConfidence;
+  verificationNote?: string;
+  verificationSources?: string[];
+  websiteSource?: string;
 }
 
 export const categoryInfo: Record<
